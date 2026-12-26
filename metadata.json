@@ -1,0 +1,8 @@
+{
+  "name": "康健診所 智慧預約掛號系統",
+  "description": "醫療院所智慧預約掛號與即時看診進度平台，提供線上選科選醫、即時診間叫號同步、預約成功自動通知，以及外網 DMZ 與診所內網單向隔離保護機制。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
